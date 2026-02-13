@@ -1,0 +1,13 @@
+Next-Word-Predictor/
+├── data/                    # Downloaded Kaggle data
+│   └── raw_text.txt         
+├── models/                  # Saved model files
+│   ├── next_word_lstm.h5    # Trained Keras model
+│   └── tokenizer.pickle     # Tokenizer for mapping words to IDs
+├── notebooks/               
+│   └── training_script.ipynb # Training process & model export
+├── src/                     # Source code modules (optional)
+│   └── utils.py             # Preprocessing helper functions
+├── app.py                   # Main Streamlit application file
+├── requirements.txt         # Dependencies (tensorflow, streamlit, etc.)
+└── README.md                # Project documentation

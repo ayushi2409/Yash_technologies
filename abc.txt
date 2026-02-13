@@ -1,0 +1,19 @@
+smart-nutrition-tracker/
+├── app/
+│   ├── backend/                # FastAPI Microservice
+│   │   ├── main.py             # Entry point (Routes & FastAPI instance)
+│   │   ├── database.py         # PyMySQL connection & table init logic
+│   │   ├── crud.py             # SQL functions (Insert/Select logic)
+│   │   └── schemas.py          # Pydantic models for request validation
+│   ├── frontend/               # Streamlit Dashboard
+│   │   ├── dashboard.py        # Main UI (Inputs, Charts, Metrics)
+│   │   └── api_client.py       # Functions using 'requests' to talk to FastAPI
+│   └── ml_models/              # Machine Learning Component
+│       ├── model_handler.py    # Logic to load .pkl and run predictions
+│       ├── trainer.py          # Script to retrain model on MySQL data
+│       └── calorie_model.pkl   # Serialized Scikit-Learn model
+├── data/
+│   └── setup.sql               # Manual backup of the MySQL schema
+├── .env                        # Database & API secrets (Not committed to Git)
+├── requirements.txt            # Project dependencies (FastAPI, PyMySQL, etc.)
+└── README.md                   # Setup guide and project overview
